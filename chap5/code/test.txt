@@ -1,0 +1,2 @@
+This is from child proccess
+This is from parent proccess
